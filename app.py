@@ -260,11 +260,11 @@ def main() -> None:
     st.markdown(
         """
         <div class="disclaimer-box">
-            <strong>Important Limitations & Non-Medical Disclaimer:</strong><br/>
-            This prediction is an <em>experimental machine-learning estimate</em> trained on 576 historical
-            donor records from a 2007 Taiwan university mobile blood drive using only four attendance attributes.
-            It does <strong>not</strong> constitute medical advice, assess clinical eligibility to donate blood,
-            or guarantee future donor behavior.
+            <strong>Important Limitations &amp; Non-Medical Disclaimer:</strong><br/>
+            This application provides an experimental machine-learning prediction based on historical data.
+            It is not medical advice, a donor eligibility assessment, or a guarantee of future donation.
+            <em>(Trained on 576 historical donor records from a 2007 Taiwan university mobile blood drive
+            using four attendance attributes.)</em>
         </div>
         """,
         unsafe_allow_html=True,

@@ -35,6 +35,24 @@ This project addresses two core objectives:
 
 ---
 
+## Technologies Used
+
+- **Language & Core Stack:** Python 3.14, NumPy, pandas, SciPy
+- **Visualization & Explainability:** Matplotlib, Seaborn, SHAP
+- **Machine Learning:** scikit-learn (`ColumnTransformer`, `PowerTransformer`, `Pipeline`, `StratifiedKFold`, `GridSearchCV`, `LogisticRegression`, `RandomForestClassifier`, `SVC`, `CalibratedClassifierCV`, `GradientBoostingClassifier`, `HistGradientBoostingClassifier`, `KNeighborsClassifier`, `DecisionTreeClassifier`, `DummyClassifier`), XGBoost, joblib
+- **Web Application & Notebook Execution:** Streamlit, Jupyter (`nbformat`, `nbclient`, `ipykernel`)
+
+---
+
+## Exploratory Data Analysis Highlights
+
+- **Zero Missing Data, Distinct Donors:** All `576` records have unique `Unnamed: 0` donor IDs and `0` missing entries; `153` identical `(RFM + Target)` profiles and `25` conflicting-label RFM groups (`149` rows) were retained to preserve true class priors.
+- **Exact Collinearity:** `Total Volume Donated (c.c.) == 250 × Number of Donations` (`r = 1.00`) across 100% of donors, motivating deterministic pruning of the volume duplicate.
+- **Right-Skewed Distributions & Genuine Outliers:** Donation counts range from `1` to `50` (`12,500` c.c.) and recency up to `74` months; genuine high-frequency repeat donors and lapsed donors were retained and handled via Yeo-Johnson power transformation rather than deletion.
+- **Key Behavioral Signals:** Recent donors (`0–4` months since last donation, ~36–37% return rate) and higher-frequency donors (`11+` donations, ~41% return rate) donate in March 2007 at substantially higher rates than lapsed or one-time donors.
+
+---
+
 ## Machine Learning Methodology & Results Summary
 
 - **Leakage Prevention:** Stratified 80/20 split (`460` train / `116` test, `random_state=42`) performed *before* all supervised feature screening, imbalance benchmarking, Yeo-Johnson `PowerTransformer` scaling, and `GridSearchCV` tuning (`StratifiedKFold(n_splits=5)`).
