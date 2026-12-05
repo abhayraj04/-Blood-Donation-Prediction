@@ -1,0 +1,43 @@
+{
+  "model_filename": "model/final_model.pkl",
+  "model_name": "Logistic Regression",
+  "raw_feature_order": [
+    "Months since Last Donation",
+    "Number of Donations",
+    "Total Volume Donated (c.c.)",
+    "Months since First Donation"
+  ],
+  "processed_feature_order": [
+    "Months since Last Donation",
+    "Number of Donations",
+    "Months since First Donation"
+  ],
+  "target_column": "Made Donation in March 2007",
+  "target_mapping": {
+    "0": "Did Not Donate in March 2007",
+    "1": "Donated in March 2007"
+  },
+  "selected_threshold": 0.34,
+  "supports_reliable_proba": true,
+  "add_engineered": false,
+  "metrics": {
+    "cv_roc_auc_mean": 0.7720129870129869,
+    "cv_roc_auc_std": 0.0392813671524231,
+    "cv_pr_auc_mean": 0.551513299803068,
+    "test_roc_auc": 0.6799918831168832,
+    "test_pr_auc": 0.46393112520389823,
+    "test_f1_at_threshold": 0.4642857142857143,
+    "test_recall_at_threshold": 0.4642857142857143,
+    "test_precision_at_threshold": 0.4642857142857143,
+    "test_balanced_acc_at_threshold": 0.6469155844155845,
+    "test_accuracy_at_threshold": 0.7413793103448276
+  },
+  "library_versions": {
+    "python": "3.14.0",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "random_state": 42
+}

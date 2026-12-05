@@ -1,0 +1,29 @@
+/* Clean dashboard styling for PRCP-1011 Blood Donation Prediction */
+.main .block-container {
+    padding-top: 2rem;
+    padding-bottom: 2.5rem;
+    max-width: 860px;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe3e3 100%);
+    border-left: 5px solid #c92a2a;
+    padding: 1.15rem 1.35rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero-banner h3 {
+    margin: 0 0 0.4rem 0;
+    color: #862e2e;
+}
+
+.disclaimer-box {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-left: 4px solid #495057;
+    padding: 0.85rem 1.1rem;
+    border-radius: 0.4rem;
+    font-size: 0.9rem;
+    color: #343a40;
+}
