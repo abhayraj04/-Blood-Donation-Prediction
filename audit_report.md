@@ -3,7 +3,7 @@
 **Project:** Blood Donation Prediction (`PRCP-1011-BloodDonaPred`)  
 **Audit Date:** 2026-12-05  
 **Primary Submission:** `PRCP-1011-BloodDonaPred.ipynb`  
-**Web Application:** `app.py` (`model/final_model.pkl`, `model/model_metadata.json`)  
+**Web Application:** `app.py` ([Streamlit](https://x9tyws6herftojhprvoqdu.streamlit.app/), `model/final_model.pkl`, `model/model_metadata.json`)  
 **GitHub Repository:** [https://github.com/abhayraj04/-Blood-Donation-Prediction](https://github.com/abhayraj04/-Blood-Donation-Prediction)
 
 ---
@@ -12,7 +12,7 @@
 
 | Metric / Property | Verified Value |
 | :--- | :--- |
-| Total Notebook Cells | `53` (`34` Markdown, `19` Code) |
+| Total Notebook Cells | `54` (`35` Markdown, `19` Code) |
 | Executed Code Cells | `19 / 19` (`Errors: 0`) |
 | Visualizations Rendered | `14` inline Matplotlib/Seaborn/SHAP figures |
 | Dataset Source & Shape | Official DataMites CSV (`data/Data/Warm_Up_Predict_Blood_Donations_-_Traning_Data.csv`), `576 rows × 6 columns` (`0` missing values) |
@@ -41,7 +41,7 @@
 | Predictive model development & comparison | **PASS** | Section 18 trains & tunes 9 classifiers (`Dummy`, `LogisticRegression`, `KNN`, `DecisionTree`, `RandomForest`, `Calibrated SVC`, `GradientBoosting`, `HistGradientBoosting`, `XGBoost`) with baseline vs. tuned CV comparison table. | None |
 | Model evaluation & confusion matrices | **PASS** | Sections 19–21 compute CV & test ROC-AUC, PR-AUC, F1, Recall, Precision, Balanced Accuracy, Accuracy, overfitting gap, OOF ROC/PR curves, threshold trade-off curve, and test confusion matrix + classification report. | None |
 | Best model selection & leak-free thresholding | **PASS** | Section 21 selects `Logistic Regression` strictly from CV (`0.7720` ROC-AUC, `0.0073` overfit gap) and optimizes threshold `0.34` solely on out-of-fold `X_train` CV probabilities before touching `X_test`. | None |
-| Feature interpretation & non-causality | **PASS** | Section 22 computes standardized coefficients, odds ratios, permutation importance (`roc_auc`, 30 repeats), Random Forest Gini importance, and SHAP summary plot with explicit non-causality framing. | None |
+| Feature interpretation & non-causality | **PASS** | Section 22 computes standardized coefficients, odds ratios, 5-fold CV validation permutation importance (`roc_auc`, 20 repeats/fold), Random Forest Gini importance, and training-set SHAP beeswarm with explicit non-causality framing. | None |
 | Challenges faced, techniques & reasons | **PASS** | Section 23 presents a 4-column table (`Challenge \| Technique Used \| Reason for Choosing the Technique \| Result or Impact`) covering 8 observed project challenges. | None |
 | Conclusions, recommendation & limitations | **PASS** | Sections 24–26 summarize verified metrics, campaign outreach tiers, non-medical scope disclaimer, small sample (`n=576`), 4-feature ceiling, and future improvements. | None |
 | All assignment tasks in one fresh-kernel notebook | **PASS** | All 26 sections reside in `PRCP-1011-BloodDonaPred.ipynb`; executed top-to-bottom via `nbclient` (`19/19` code cells succeeded, `0` errors, `14` figures). | None |
@@ -63,4 +63,4 @@
 | Dependencies & `requirements.txt` check | **PASS** | All 13 dependencies in `requirements.txt` verified importable via `importlib.util.find_spec`; no missing dependencies or runtime errors. | None |
 | `README.md` portfolio & deployment docs | **PASS** | `README.md` includes title, overview, EDA highlights, methodology, 9 models compared, exact results, structure, local run steps, GitHub URL, and Streamlit Cloud guide. | None |
 | GitHub repository finalization & push | **PASS** | Initialized local `main` branch (`00be430`+), verified `.gitignore` excludes caches/ZIP/logs, confirmed zero credentials committed, and pushed cleanly to `https://github.com/abhayraj04/-Blood-Donation-Prediction.git` (`origin/main` verified via `git ls-remote`). | None |
-| Live Streamlit Community Cloud URL | **NOT TESTED** | Deploying on `https://share.streamlit.io/` requires manual owner sign-in, GitHub repository selection, and app launch authorization. | Sign in to `share.streamlit.io`, select `abhayraj04/-Blood-Donation-Prediction` (`main`, `app.py`), and click **Deploy**. |
+| Live Streamlit Community Cloud URL | **NOT TESTED** | Deployed at [Streamlit](https://x9tyws6herftojhprvoqdu.streamlit.app/); unauthenticated HTTP probe returned `303` redirect to `share.streamlit.io/-/auth/app` (app appears access-gated / private in Streamlit Cloud settings). | Set app sharing to **Public** in Streamlit Community Cloud settings if public unauthenticated access is desired. |

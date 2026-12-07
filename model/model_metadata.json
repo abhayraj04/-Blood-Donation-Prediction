@@ -33,11 +33,11 @@
     "test_accuracy_at_threshold": 0.7413793103448276
   },
   "library_versions": {
-    "python": "3.14.0",
-    "pandas": "3.0.6",
-    "numpy": "2.5.4",
-    "scikit_learn": "1.9.1",
-    "joblib": "1.6.0"
+    "python": "3.13.9",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.7.2",
+    "joblib": "1.5.2"
   },
   "random_state": 42
 }

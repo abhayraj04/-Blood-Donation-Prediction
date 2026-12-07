@@ -253,6 +253,7 @@ def main() -> None:
             - **Held-Out Test ROC-AUC:** `{metrics.get('test_roc_auc', 0.0):.4f}` | **Test PR-AUC:** `{metrics.get('test_pr_auc', 0.0):.4f}`
             - **Test F1 / Recall / Precision (@ `{threshold:.2f}`):** `{metrics.get('test_f1_at_threshold', 0.0):.4f}` / `{metrics.get('test_recall_at_threshold', 0.0):.4f}` / `{metrics.get('test_precision_at_threshold', 0.0):.4f}`
             - **Input Features Used:** `{', '.join(metadata.get('processed_feature_order', []))}`
+            - **Links:** [Streamlit](https://x9tyws6herftojhprvoqdu.streamlit.app/) | [GitHub Repository](https://github.com/abhayraj04/-Blood-Donation-Prediction)
             """
         )
 
